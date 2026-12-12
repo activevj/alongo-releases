@@ -17,7 +17,7 @@ To verify in PowerShell: `Get-FileHash .\Peekalong-Setup-0.1.0.exe -Algorithm SH
 ## Requirements
 
 - Windows 10 or 11 only (for now)
-- Your own Anthropic API key. You enter it in the app on first run. You pay Anthropic directly for usage.
+- Your own Anthropic API key (or a Peekalong plan). You enter the key in the app on first run, and you pay Anthropic directly for usage.
 - A microphone and speakers for voice coaching
 
 ## Install
@@ -28,10 +28,12 @@ To verify in PowerShell: `Get-FileHash .\Peekalong-Setup-0.1.0.exe -Algorithm SH
 
 ## Privacy
 
-- Transcripts and session data stay on your computer.
-- Screenshots and questions you send to the coach go to Anthropic's API using your key, and are handled under Anthropic's terms.
-- The app does not send your data to anyone else.
-
+- Your transcripts and notes stay on your PC.
+- When you ask a question, your words and one screenshot go to Anthropic to get the answer. This is direct with your own API key, or through Peekalong's relay on a plan.
+- The app also contacts GitHub to check for updates, and downloads its speech and voice models once (from GitHub and Hugging Face).
+- No analytics.
+- The older optional OpenAI mode sends data to OpenAI only if you set an OpenAI key.
 ## Feedback
 
 Open an [issue](https://github.com/activevj/alongo-releases/issues) or message Vijay directly.
+
